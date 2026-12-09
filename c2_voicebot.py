@@ -1,5 +1,7 @@
 ##### 기본 정보 입력 #####
 import streamlit as st
+# audiorecorder 패키지 추가
+from audiorecorder import audiorecorder
 # OpenAI 패키지 변경 (v1.x 대응)
 from openai import OpenAI
 # 파일 삭제를 위한 패키지 추가
