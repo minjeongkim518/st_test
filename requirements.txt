@@ -1,5 +1,4 @@
 streamlit
+streamlit-audiorecorder
 openai
 gTTS
-AudioRecorder
-PyAudio
