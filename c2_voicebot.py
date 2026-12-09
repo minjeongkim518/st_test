@@ -82,7 +82,7 @@ def main():
         st.session_state["check_reset"] = False
 
     # 제목 
-    st.header("음성 비서 프로그램")
+    st.header("민정 프로그램")
     st.markdown("---")
 
     # 기본 설명
